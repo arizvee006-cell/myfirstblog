@@ -99,6 +99,7 @@ section{padding:3.6rem 0}
 .section-head p{color:var(--muted);max-width:30rem;margin:0}
 .kicker{color:var(--green);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
 .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card-grid.four{grid-template-columns:1fr 1fr}
 @media (max-width:960px){.card-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.card-grid{grid-template-columns:1fr}.section-head{flex-direction:column;align-items:start}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
