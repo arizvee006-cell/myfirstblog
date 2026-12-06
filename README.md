@@ -1,6 +1,6 @@
 # Lawn & Leaf — Static Lawn Care Blog
 
-A modern, lightweight, **zero-JavaScript** static blog built for **Cloudflare Pages**
+A modern, lightweight, **zero-JavaScript** static blog built for **Cloudflare**
 (deployed automatically from this GitHub repository).
 
 ## What's inside
@@ -17,7 +17,7 @@ Every page includes SEO meta tags: title, description, canonical URL, Open Graph
 Twitter Card, and JSON-LD structured data (BlogPosting, BreadcrumbList, FAQPage).
 The only `<script>` tags are JSON-LD data blocks — there is no executable JavaScript.
 
-## Cloudflare Pages settings
+## Cloudflare deployment settings
 
 - **Framework preset:** None
 - **Build command:** *(leave empty)*
@@ -26,13 +26,13 @@ The only `<script>` tags are JSON-LD data blocks — there is no executable Java
 
 Pushing to `main` triggers a new deployment automatically.
 
-## ⚠️ Change the domain
+## Domain
 
-Canonical URLs, Open Graph tags, the sitemap and RSS feed currently use the
-placeholder domain **`https://myfirstblog.pages.dev`**.
+Canonical URLs, Open Graph tags, the sitemap and RSS feed use
+**`https://myfirstblog.a-rizvee006.workers.dev`**.
 
-If your Cloudflare Pages URL (or custom domain) is different, do a find-and-replace
-of `myfirstblog.pages.dev` with your real domain across all files, then push.
+If you add a custom domain later, do a find-and-replace of
+`myfirstblog.a-rizvee006.workers.dev` with your new domain across all files, then push.
 
 ## Adding a new post
 
@@ -41,7 +41,7 @@ of `myfirstblog.pages.dev` with your real domain across all files, then push.
 2. Edit the `<title>`, meta description, canonical/OG URLs, JSON-LD, headings and content.
 3. Add a card for the post on `index.html`.
 4. Add the URL to `sitemap.xml` and an item to `feed.xml`.
-5. Commit and push — Cloudflare Pages deploys it automatically.
+5. Commit and push — Cloudflare deploys it automatically.
 
 ## Images
 
