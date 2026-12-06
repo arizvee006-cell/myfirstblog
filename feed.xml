@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lawn &amp; Leaf</title>
+  <link>https://myfirstblog.pages.dev/</link>
+  <description>Practical lawn care guides on mowing, watering, fertilizing and overseeding.</description>
+  <language>en-us</language>
+  <atom:link href="https://myfirstblog.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>How to Mow Your Lawn Like a Pro: Height, Frequency &amp; Stripes</title>
+    <link>https://myfirstblog.pages.dev/posts/how-to-mow-your-lawn/</link>
+    <guid isPermaLink="true">https://myfirstblog.pages.dev/posts/how-to-mow-your-lawn/</guid>
+    <description>The right mowing height, frequency and technique for a thicker, greener, weed-resistant lawn.</description>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0600</pubDate>
+    <category>Mowing</category>
+  </item>
+  <item>
+    <title>How Often Should You Water Your Lawn? The Deep-Watering Guide</title>
+    <link>https://myfirstblog.pages.dev/posts/how-often-to-water-your-lawn/</link>
+    <guid isPermaLink="true">https://myfirstblog.pages.dev/posts/how-often-to-water-your-lawn/</guid>
+    <description>1–1.5 inches per week, deep and infrequent, early in the morning — the schedule that builds drought-proof roots.</description>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0600</pubDate>
+    <category>Watering</category>
+  </item>
+  <item>
+    <title>How to Overseed a Thin Lawn: Step-by-Step Guide to Thicker Grass</title>
+    <link>https://myfirstblog.pages.dev/posts/how-to-overseed-a-thin-lawn/</link>
+    <guid isPermaLink="true">https://myfirstblog.pages.dev/posts/how-to-overseed-a-thin-lawn/</guid>
+    <description>Timing, seed choice, soil prep, seeding rate and watering — everything you need to turn a thin lawn thick.</description>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0600</pubDate>
+    <category>Seeding</category>
+  </item>
+</channel>
+</rss>
